@@ -2,6 +2,9 @@ import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import  DisableButon  from './DisableButon';
 import Buttonne from './Buton'
+import HomeScreen   from "./src/screens/HomeScreen";
+import {NavigationContainer} from '@react-navigation/native'
+
 
 function disableButon () {
   return(
@@ -14,19 +17,15 @@ function disableButon () {
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <HomeScreen/>
       
-        <Text style={styles.textstyle}>Akory aby tsika</Text>
-        <DisableButon/>
-        <Buttonne/>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
-    flex: 2,
+    flex: 1,
     backgroundColor: '#cfe2cc',
     alignItems: 'center',
     justifyContent: 'center',
