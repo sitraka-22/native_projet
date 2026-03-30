@@ -1,37 +1,22 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-import  DisableButon  from './DisableButon';
-import Buttonne from './Buton'
-import HomeScreen   from "./src/screens/HomeScreen";
-import {NavigationContainer} from '@react-navigation/native'
+import React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
+// Import des fichiers fils
+import HomeScreen from './src/screens/HomeScreen';
+import FeaturScreen from './src/screens/FeaturScreen';
+import ContactScreen from './src/screens/ContactScreen';
 
-function disableButon () {
-  return(
-      <View>
-        <Text>Hello boy</Text>
-      </View>
-  );
-}
+const Tab = createBottomTabNavigator();
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <HomeScreen/>
-      
-    </View>
+    <NavigationContainer>
+      <Tab.Navigator screenOptions={{ tabBarActiveTintColor: '#007AFF' }}>
+        <Tab.Screen name="Accueil" component={HomeScreen} />
+        <Tab.Screen name="Fonctionnalités" component={FeaturScreen} />
+        <Tab.Screen name="Contact" component={ContactScreen} />
+      </Tab.Navigator>
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#cfe2cc',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  textstyle: {
-    backgroundColor:'#875',
-    padding:'auto'
-  },
-});
