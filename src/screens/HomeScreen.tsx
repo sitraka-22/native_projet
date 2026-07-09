@@ -28,7 +28,7 @@ export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.textestyle}>
-        <Text style={styles.Titre}>Bienvenu dans notre appli !</Text>
+        <Text style={styles.Titre}>Tongasoa leka dans notre appli !</Text>
         <Text style={styles.subtitel}>
           La solution moderne pour votre business.
         </Text>
